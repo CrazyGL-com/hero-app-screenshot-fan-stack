@@ -1,0 +1,41 @@
+{
+  "name": "@crazygl/hero-app-screenshot-fan-stack",
+  "version": "0.1.0",
+  "description": "App screenshots fan up from below in a looping stack — the lead screen drifts away while the next card animates forward and a new one slides in at the back.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./metadata.json": "./metadata.json",
+    "./style.css": "./style.css"
+  },
+  "files": [
+    "dist",
+    "metadata.json",
+    "style.css",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@crazygl/core": "^0.1.0",
+    "three": "^0.184.0"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "license": "Apache-2.0",
+  "author": "ybouane",
+  "homepage": "https://crazygl.com/hero/app-screenshot-fan-stack",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crazygl-com/hero-app-screenshot-fan-stack.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
